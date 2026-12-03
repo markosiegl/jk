@@ -1,0 +1,105 @@
+body {
+    background-image: linear-gradient(to right, blue, lightblue);
+}
+
+h1 {
+    font-family: "Space Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    color: white;
+}
+
+h2 {
+    font-family: "Space Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+    color: white;
+}
+
+a {
+    font-family: "Space Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    color: white;
+}
+
+p {
+    font-family: "Space Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    color: white;
+}
+
+img {
+    width: 25%;
+    height: auto;
+    border-radius: 10%
+    
+}
+
+#license {
+    font-size: 12px
+}
+
+.Jahreszahl {
+    font-family: "Space Grotesk", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    color: white;
+
+}
+/* Listenpunkte entfernen und Abstand zwischen den Einträgen schaffen */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Bild und Text nebeneinander anordnen */
+ul li {
+    display: flex;
+    align-items: center; /* vertikal mittig zum Bild ausrichten */
+    gap: 16px;           /* Abstand zwischen Bild und Liedname */
+}
+
+/* Cover-Größe anpassen (auf Handy ggf. etwas kleiner, damit Platz für den Text bleibt) */
+.albumcover {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    flex-shrink: 0;      /* verhindert, dass das Bild gequetscht wird */
+    border-radius: 8px;  /* optional: leicht abgerundete Ecken */
+    transition: transform 0.2s;
+}
+
+/* Schriftstil für den Liednamen */
+.song {
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 500;
+    font-size: 1.1rem;
+    text-decoration: none;
+}
+
+.song:hover {
+    text-decoration: underline;
+}
+
+
+.albumcover:hover { 
+    transform: scale(1.05);
+}
+
+iframe {
+    max-width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
+    border-radius: 10px;
+}
